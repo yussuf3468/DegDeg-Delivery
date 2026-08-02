@@ -93,7 +93,13 @@ export default function ProductDetailPage() {
   return <ProductDetail product={product} products={products} />;
 }
 
-function ProductDetail({ product, products }: { product: Product; products: Product[] }) {
+function ProductDetail({
+  product,
+  products,
+}: {
+  product: Product;
+  products: Product[];
+}) {
   const { addItem } = useCart();
   const ui = useStorefrontUI();
   const wishlist = useWishlist();
@@ -198,7 +204,7 @@ function ProductDetail({ product, products }: { product: Product; products: Prod
                 boxShadow: "var(--sf-shadow-md)",
               }}
             >
-              <div className="aspect-[4/5] max-h-[70vh] w-full transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.04]">
+              <div className="aspect-[4/5] w-full transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.04]">
                 <OptimizedImage
                   src={product.image_url}
                   alt={product.name}
@@ -388,10 +394,7 @@ function ProductDetail({ product, products }: { product: Product; products: Prod
             {/* Trust strip */}
             <div
               className="mt-7 grid grid-cols-3 gap-3 rounded-2xl p-4"
-              style={{
-                background: "var(--sf-surface)",
-                border: "1px solid var(--sf-line)",
-              }}
+              style={{ background: "var(--sf-surface)", border: "1px solid var(--sf-line)" }}
             >
               {[
                 { icon: Truck, label: "Same-day Nairobi delivery" },
