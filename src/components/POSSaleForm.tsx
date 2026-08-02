@@ -1181,6 +1181,14 @@ export default function POSSaleForm({
                   </span>
                 </div>
               )}
+              {cart.length > 0 && (
+                <div className="flex justify-between text-sm">
+                  <span className="text-slate-600 dark:text-slate-400">Est. profit</span>
+                  <span className="font-semibold text-blue-600 dark:text-blue-400">
+                    KES {totalProfit.toLocaleString()}
+                  </span>
+                </div>
+              )}
               <div className="flex justify-between items-baseline pt-1 mt-1 border-t border-dashed border-slate-200 dark:border-slate-700">
                 <span className="text-sm font-bold text-slate-900 dark:text-white">
                   TOTAL
